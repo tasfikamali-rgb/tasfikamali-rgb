@@ -18,14 +18,15 @@ Hey, I'm Sabit. I study Computing Science at the University of Alberta with a fo
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec3-light.svg"><img alt="03 Selected work" src="assets/sec3-light.svg" width="100%"></picture>
 
-<a href="https://team-victores.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emberlink-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/emberlink-light.svg"><img alt="EmberLink, a wildfire evacuation help platform built by Team Victores at the UAlberta Climate and Health Hackathon. Try the live demo." src="assets/emberlink-light.svg" width="100%"></picture></a>
+<a href="https://team-victores.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-emberlink-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-emberlink-light.svg"><img alt="EmberLink, wildfire evacuation help built by Team Victores at the UAlberta Climate and Health Hackathon. Try the live demo." src="assets/project-emberlink-light.svg" width="100%"></picture></a>
 
-<p>
-<a href="https://github.com/tasfikamali-rgb/TakaDe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/takade-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/takade-light.svg"><img alt="TakaDe, a SwiftUI app for shared expenses in Bangladesh. View the repo." src="assets/takade-light.svg" width="49%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/knead-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/knead-light.svg"><img alt="Knead Tech Learning Platform, CMPUT 401 capstone, in progress" src="assets/knead-light.svg" width="49%"></picture>
-</p>
+<a href="https://github.com/tasfikamali-rgb/TakaDe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-takade-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-takade-light.svg"><img alt="TakaDe, a SwiftUI app for shared expenses in Bangladesh. View the repo." src="assets/project-takade-light.svg" width="100%"></picture></a>
 
-<a href="https://github.com/tasfikamali-rgb/EventLottery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eventlottery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/eventlottery-light.svg"><img alt="EventLottery, an Android app for fair lottery based event registration. Read the case study." src="assets/eventlottery-light.svg" width="100%"></picture></a>
+<a href="https://szngames.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-train-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-train-light.svg"><img alt="Train to 10K, a daily low-poly 3D web game built with three.js. Play it." src="assets/project-train-light.svg" width="100%"></picture></a>
+
+<a href="https://github.com/tasfikamali-rgb/EventLottery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eventlottery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-eventlottery-light.svg"><img alt="EventLottery, an Android app for fair lottery based event registration. Read the case study." src="assets/project-eventlottery-light.svg" width="100%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-knead-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-knead-light.svg"><img alt="Knead Tech Learning Platform, CMPUT 401 capstone, in progress. Code is private." src="assets/project-knead-light.svg" width="100%"></picture>
 
 <sub>Most of my code lives in private course and client repos because of academic integrity rules and client confidentiality. Happy to walk through any of it on a call.</sub>
 
